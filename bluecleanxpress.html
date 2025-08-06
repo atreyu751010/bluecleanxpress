@@ -1,0 +1,110 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blue Clean Xpress</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Roboto', sans-serif;
+        }
+        body {
+            background-color: #f7f9fb;
+            color: #333;
+            line-height: 1.6;
+        }
+        header {
+            background-color: #6e7172;
+            color: white;
+            padding: 2rem 1rem;
+            text-align: center;
+        }
+        header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+        }
+        header p {
+            font-size: 1.2rem;
+            font-style: italic;
+        }
+        .section {
+            padding: 2rem 1rem;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+        .section h2 {
+            color: #00c2ff;
+            font-size: 1.8rem;
+            margin-bottom: 1rem;
+        }
+        .services ul {
+            list-style: none;
+            margin-left: 1rem;
+        }
+        .services li::before {
+            content: "✓ ";
+            color: #6e7172;
+            font-weight: bold;
+        }
+        .image-banner {
+            background: url('https://images.unsplash.com/photo-1618835961886-8961b75e412e') no-repeat center center/cover;
+            height: 250px;
+            animation: fadeInZoom 8s infinite alternate;
+        }
+        @keyframes fadeInZoom {
+            0% { opacity: 0.8; transform: scale(1); }
+            100% { opacity: 1; transform: scale(1.03); }
+        }
+        .contact {
+            background-color: #f0f0f0;
+            padding: 1rem;
+            border-radius: 10px;
+        }
+        footer {
+            text-align: center;
+            padding: 1rem;
+            font-size: 0.9rem;
+            color: #777;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Blue Clean Xpress</h1>
+        <p>“Ropa limpia. Atención rápida. Siempre contigo.”</p>
+    </header>
+
+    <div class="image-banner"></div>
+
+    <div class="section services">
+        <h2>Servicios</h2>
+        <ul>
+            <li>Lavandería, Planchaduría y Tintorería</li>
+            <li>Precios especiales para Fuerzas Armadas</li>
+            <li>Recolección y entrega a domicilio (con cargo extra)</li>
+            <li>Precios especiales para hoteles</li>
+            <li>Lavado de ropa, edredones, toallas, fundas de almohada</li>
+            <li>Precio por kilogramo</li>
+        </ul>
+    </div>
+
+    <div class="section contact">
+        <h2>Horario de Atención</h2>
+        <p>Lunes a Viernes: 10:00 am – 7:00 pm</p>
+        <p>Sábados: 10:00 am – 3:00 pm</p>
+
+        <h2>Contáctanos</h2>
+        <p>WhatsApp: <a href="https://wa.me/527774497367" target="_blank">777 449 7367</a></p>
+        <p>Dirección: Avenida Domingo Diez 2020 Local C, Colonia La Paloma, C.P. 62210, Cuernavaca, Morelos</p>
+    </div>
+
+    <footer>
+        &copy; 2025 Blue Clean Xpress. Todos los derechos reservados.
+    </footer>
+</body>
+</html>
